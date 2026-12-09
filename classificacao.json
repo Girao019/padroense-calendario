@@ -5,6 +5,17 @@
  "tabela": [
   {
    "pos": "1",
+   "equipa": "GONDOMAR CULTURAL",
+   "j": "11",
+   "v": "6",
+   "e": "2",
+   "d": "3",
+   "gm": "326",
+   "gs": "328",
+   "pts": "25"
+  },
+  {
+   "pos": "2",
    "equipa": "AA ÁGUAS SANTAS 'B'",
    "j": "10",
    "v": "7",
@@ -15,7 +26,7 @@
    "pts": "25"
   },
   {
-   "pos": "2",
+   "pos": "3",
    "equipa": "AC LAMEGO /Naturdouro Viagens",
    "j": "10",
    "v": "6",
@@ -26,7 +37,7 @@
    "pts": "23"
   },
   {
-   "pos": "3",
+   "pos": "4",
    "equipa": "PADROENSE FC",
    "j": "10",
    "v": "6",
@@ -35,17 +46,6 @@
    "gm": "283",
    "gs": "277",
    "pts": "23"
-  },
-  {
-   "pos": "4",
-   "equipa": "GONDOMAR CULTURAL",
-   "j": "10",
-   "v": "5",
-   "e": "2",
-   "d": "3",
-   "gm": "293",
-   "gs": "304",
-   "pts": "22"
   },
   {
    "pos": "5",
@@ -72,13 +72,13 @@
   {
    "pos": "7",
    "equipa": "AC VERMOIM /LUZACRIL",
-   "j": "10",
+   "j": "11",
    "v": "3",
    "e": "2",
-   "d": "5",
-   "gm": "272",
-   "gs": "277",
-   "pts": "18"
+   "d": "6",
+   "gm": "296",
+   "gs": "310",
+   "pts": "19"
   },
   {
    "pos": "8",
