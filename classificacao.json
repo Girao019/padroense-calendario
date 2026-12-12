@@ -5,6 +5,28 @@
  "tabela": [
   {
    "pos": "1",
+   "equipa": "AA ÁGUAS SANTAS 'B'",
+   "j": "11",
+   "v": "8",
+   "e": "1",
+   "d": "2",
+   "gm": "343",
+   "gs": "305",
+   "pts": "28"
+  },
+  {
+   "pos": "2",
+   "equipa": "AC LAMEGO /Naturdouro Viagens",
+   "j": "11",
+   "v": "7",
+   "e": "1",
+   "d": "3",
+   "gm": "337",
+   "gs": "302",
+   "pts": "26"
+  },
+  {
+   "pos": "3",
    "equipa": "GONDOMAR CULTURAL",
    "j": "11",
    "v": "6",
@@ -15,48 +37,26 @@
    "pts": "25"
   },
   {
-   "pos": "2",
-   "equipa": "AA ÁGUAS SANTAS 'B'",
-   "j": "10",
-   "v": "7",
-   "e": "1",
-   "d": "2",
-   "gm": "309",
-   "gs": "272",
-   "pts": "25"
-  },
-  {
-   "pos": "3",
-   "equipa": "AC LAMEGO /Naturdouro Viagens",
-   "j": "10",
-   "v": "6",
-   "e": "1",
-   "d": "3",
-   "gm": "304",
-   "gs": "274",
-   "pts": "23"
-  },
-  {
    "pos": "4",
    "equipa": "PADROENSE FC",
-   "j": "10",
+   "j": "11",
    "v": "6",
    "e": "1",
-   "d": "3",
-   "gm": "283",
-   "gs": "277",
-   "pts": "23"
+   "d": "4",
+   "gm": "311",
+   "gs": "310",
+   "pts": "24"
   },
   {
    "pos": "5",
    "equipa": "ACADÉMICO FC /Ribadouro",
-   "j": "10",
+   "j": "11",
    "v": "5",
    "e": "1",
-   "d": "4",
-   "gm": "266",
-   "gs": "268",
-   "pts": "21"
+   "d": "5",
+   "gm": "299",
+   "gs": "302",
+   "pts": "22"
   },
   {
    "pos": "6",
