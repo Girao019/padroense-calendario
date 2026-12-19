@@ -5,6 +5,17 @@
  "tabela": [
   {
    "pos": "1",
+   "equipa": "AC LAMEGO /Naturdouro Viagens",
+   "j": "12",
+   "v": "8",
+   "e": "1",
+   "d": "3",
+   "gm": "370",
+   "gs": "324",
+   "pts": "29"
+  },
+  {
+   "pos": "2",
    "equipa": "AA ÁGUAS SANTAS 'B'",
    "j": "11",
    "v": "8",
@@ -13,17 +24,6 @@
    "gm": "343",
    "gs": "305",
    "pts": "28"
-  },
-  {
-   "pos": "2",
-   "equipa": "AC LAMEGO /Naturdouro Viagens",
-   "j": "11",
-   "v": "7",
-   "e": "1",
-   "d": "3",
-   "gm": "337",
-   "gs": "302",
-   "pts": "26"
   },
   {
    "pos": "3",
@@ -61,13 +61,13 @@
   {
    "pos": "6",
    "equipa": "CDC S. PAIO OLEIROS",
-   "j": "11",
+   "j": "12",
    "v": "4",
    "e": "2",
-   "d": "5",
-   "gm": "276",
-   "gs": "293",
-   "pts": "21"
+   "d": "6",
+   "gm": "298",
+   "gs": "326",
+   "pts": "22"
   },
   {
    "pos": "7",
